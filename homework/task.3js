@@ -1,0 +1,4 @@
+const radius = 3;
+const height = 7;
+const volumeOfCylinder = Math.PI * radius ** 2 * height;
+console.log("Об'єм циліндра:", volumeOfCylinder.toFixed(2));
